@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+pyspark
+python-multipart
+sh
+sqlalchemy
+psycopg2-binary
+alembic
+python-jose[cryptography]
+passlib
+# No backend dependencies needed for PBKDF2
+prophet
+ortools
+stripe
+fpdf2
+slowapi

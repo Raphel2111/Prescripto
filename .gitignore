@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+env/
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+postgres_data/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Build & Dist
+dist/
+build/
+*.egg-info/
+out/
+.next/
+
+# Logs & Debug
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# Project specific temporary files
+massive_test_data.csv
+test_report*.txt
+simulation_*.txt
+verify_output.txt
+final_verif.txt
+*.webp
+*.mp4
+*.MOV
+data/*.joblib
+data/*.pkl
+data/*.pth
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/dist
+**/build

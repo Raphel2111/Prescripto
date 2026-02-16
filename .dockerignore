@@ -1,0 +1,7 @@
+__pycache__
+node_modules
+.git
+.venv
+venv
+dist
+.env
